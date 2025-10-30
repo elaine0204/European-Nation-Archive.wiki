@@ -1,0 +1,13 @@
+## 🇪🇺 European Nation Archive
+- [[Home]]
+- **Indexes**
+  - [[Archive-Index]]
+  - [[Nations-Index]]
+  - [[Events-Index]]
+  - [[Leaders-Index]]
+  - [[Economy-Index]]
+  - [[Maps-Index]]
+- **Resources**
+  - [[Getting-Started]]
+  - [[Page-Templates]]
+- [[Changelog]]
